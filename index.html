@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Моя практична робота</title>
+    <style>
+        /* ЦЕ CSS (СТИЛІ) - тут ми кажемо, як все має виглядати */
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f3;
+            margin: 20px;
+        }
+
+        h2 { border-bottom: 2px solid #333; padding-bottom: 5px; }
+
+        /* Спільні налаштування для блоків (завдання 1, 2, 3) */
+        .container {
+            display: flex; /* Робимо контейнер гнучким */
+            margin-bottom: 50px;
+            padding: 20px;
+            border: 2px dashed #999;
+        }
+
+        .box {
+            width: 60px;
+            height: 60px;
+            background-color: coral;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 24px;
+            margin: 10px;
+        }
+
+        /* ЗАВДАННЯ 1: Все в центрі */
+        .task-1 { 
+            background-color: lightblue; 
+            justify-content: center; 
+        }
+
+        /* ЗАВДАННЯ 2: Розкидані по боках */
+        .task-2 { 
+            background-color: lightgreen; 
+            justify-content: space-between; 
+        }
+
+        /* ЗАВДАННЯ 3: У стовпчик */
+        .task-3 { 
+            background-color: lightyellow; 
+            flex-direction: column; 
+            align-items: center;
+        }
+
+        /* ЗАВДАННЯ 5: Картка профілю */
+        .profile-card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 0 auto;
+        }
+
+        .profile-pic {
+            width: 100px;
+            height: 100px;
+            background-color: #ddd;
+            border-radius: 50%; /* Робимо коло */
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Завдання 1 (Центр)</h2>
+    <div class="container task-1">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+    </div>
+
+    <h2>Завдання 2 (По краях)</h2>
+    <div class="container task-2">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+    </div>
+
+    <h2>Завдання 3 (Стовпчик)</h2>
+    <div class="container task-3">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+    </div>
+
+    <h2>Завдання 5 (Картка)</h2>
+    <div class="profile-card">
+        <div class="profile-pic"></div> <h3>Ім'я Користувача</h3>
+        <p>Привіт! Я вивчаю Flexbox.</p>
+        <div style="display: flex; gap: 10px;">
+            <a href="#">FB</a> <a href="#">IG</a>
+        </div>
+    </div>
+
+</body>
+</html>
